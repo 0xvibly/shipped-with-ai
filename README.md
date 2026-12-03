@@ -15,9 +15,9 @@ This README is a daily snapshot. The live directory has search, category filters
 
 ## How this list is built
 
-This file is **regenerated every day by [GitHub Actions](.github/workflows/update.yml)**, straight from the live [vibeking.fun](https://vibeking.fun) directory via its free public API (`GET /api/products`, no key, CORS enabled — see [the docs](https://vibeking.fun/api) or the [vibeking-api](https://github.com/0xvibly/vibeking-api) repo). Nothing here is hand-curated, so it never goes stale: **2,645 products** across **16 categories**, each section showing the top 15 by community upvotes. Last updated 2026-12-01.
+This file is **regenerated every day by [GitHub Actions](.github/workflows/update.yml)**, straight from the live [vibeking.fun](https://vibeking.fun) directory via its free public API (`GET /api/products`, no key, CORS enabled — see [the docs](https://vibeking.fun/api) or the [vibeking-api](https://github.com/0xvibly/vibeking-api) repo). Nothing here is hand-curated, so it never goes stale: **2,645 products** across **16 categories**, each section showing the top 15 by community upvotes. Last updated 2026-12-03.
 
-Every listed URL is re-probed on a schedule, and the source API publishes the result: **2,308 confirmed live**, 78 at risk, 259 dead, 0 not yet checked. Most directories never tell you how much of their index has rotted.
+Every listed URL is re-probed on a schedule, and the source API publishes the result: **2,311 confirmed live**, 77 at risk, 257 dead, 0 not yet checked. Most directories never tell you how much of their index has rotted.
 
 ## Contents
 
@@ -121,8 +121,9 @@ Every listed URL is re-probed on a schedule, and the source API publishes the re
 
 ## Productivity
 
-- [Strokara](https://strokara.com) — Draw or write on any photo, replay every stroke — inspired by Samsung's Live Message. ▲ 8 · [VibeKing](https://vibeking.fun/product/5405)
+- [Strokara](https://strokara.com) — Draw or write on any photo, replay every stroke — inspired by Samsung's Live Message. ▲ 9 · [VibeKing](https://vibeking.fun/product/5405)
 - [Voyager](https://voyager.fm) — Put agents where the work is. ▲ 2 · [VibeKing](https://vibeking.fun/product/5367)
+- [Novastart](https://novastart.com/) — Apps and files on an infinite canvas where people and AI agents work together. ▲ 2 · [VibeKing](https://vibeking.fun/product/5406)
 - [AI Content Shield](https://www.aicontentshield.app/) — AI Content Blocker for YouTube, Social Feeds & Google. ▲ 1 · [VibeKing](https://vibeking.fun/product/3362)
 - [Shrimp Tank](https://shrimptank.app/) — Aquarium app for shrimp keepers. ▲ 1 · [VibeKing](https://vibeking.fun/product/3424)
 - [BandMate](https://www.bandmatemusic.com/) — BandMate is a free cross-platform utility that synchronizes song management, chord visualization, and setlist… ▲ 1 · [VibeKing](https://vibeking.fun/product/4896)
@@ -131,11 +132,10 @@ Every listed URL is re-probed on a schedule, and the source API publishes the re
 - [How to Learn English Fast](https://howtolearnenglishfast.com/) — Achieve English Fluency Faster with a Course Made for You. ▲ 1 · [VibeKing](https://vibeking.fun/product/5281)
 - [Threadly](https://usethreadly.co) — Find and manage online conversations. ▲ 1 · [VibeKing](https://vibeking.fun/product/5295)
 - [GPT Transcribe](https://gpt-transcribe.im) — Transcribe audio and video with speaker labels in the browser. ▲ 1 · [VibeKing](https://vibeking.fun/product/5317)
-- [Novastart](https://novastart.com/) — Apps and files on an infinite canvas where people and AI agents work together. ▲ 1 · [VibeKing](https://vibeking.fun/product/5406)
+- [tmps.fyi – Online Clipboard](https://tmps.fyi) — Share text, images, and files across devices — no app, no sign-up. ▲ 1 · [VibeKing](https://vibeking.fun/product/5464)
 - [Bond](https://www.bondapp.io/) — The AI to-do list that does itself. ▲ 0 · [VibeKing](https://vibeking.fun/product/2722)
 - [ProductBridge](https://productbridge.io/) — Agent that collects feedback across multiple platforms. ▲ 0 · [VibeKing](https://vibeking.fun/product/2752)
 - [kuku](https://kuku.mom/) — Obsidian — but a lot has changed. ▲ 0 · [VibeKing](https://vibeking.fun/product/2757)
-- [Bluedot](https://www.bluedothq.com/) — Record on Apple Watch. Sync with Claude. ▲ 0 · [VibeKing](https://vibeking.fun/product/2789)
 
 *…and 169 more in [Productivity on VibeKing](https://vibeking.fun/best).*
 
