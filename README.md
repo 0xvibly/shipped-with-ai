@@ -15,9 +15,9 @@ This README is a daily snapshot. The live directory has search, category filters
 
 ## How this list is built
 
-This file is **regenerated every day by [GitHub Actions](.github/workflows/update.yml)**, straight from the live [vibeking.fun](https://vibeking.fun) directory via its free public API (`GET /api/products`, no key, CORS enabled — see [the docs](https://vibeking.fun/api) or the [vibeking-api](https://github.com/0xvibly/vibeking-api) repo). Nothing here is hand-curated, so it never goes stale: **2,645 products** across **16 categories**, each section showing the top 15 by community upvotes. Last updated 2026-12-03.
+This file is **regenerated every day by [GitHub Actions](.github/workflows/update.yml)**, straight from the live [vibeking.fun](https://vibeking.fun) directory via its free public API (`GET /api/products`, no key, CORS enabled — see [the docs](https://vibeking.fun/api) or the [vibeking-api](https://github.com/0xvibly/vibeking-api) repo). Nothing here is hand-curated, so it never goes stale: **2,645 products** across **16 categories**, each section showing the top 15 by community upvotes. Last updated 2026-12-04.
 
-Every listed URL is re-probed on a schedule, and the source API publishes the result: **2,311 confirmed live**, 77 at risk, 257 dead, 0 not yet checked. Most directories never tell you how much of their index has rotted.
+Every listed URL is re-probed on a schedule, and the source API publishes the result: **2,314 confirmed live**, 69 at risk, 262 dead, 0 not yet checked. Most directories never tell you how much of their index has rotted.
 
 ## Contents
 
@@ -122,8 +122,8 @@ Every listed URL is re-probed on a schedule, and the source API publishes the re
 ## Productivity
 
 - [Strokara](https://strokara.com) — Draw or write on any photo, replay every stroke — inspired by Samsung's Live Message. ▲ 9 · [VibeKing](https://vibeking.fun/product/5405)
+- [Novastart](https://novastart.com/) — Apps and files on an infinite canvas where people and AI agents work together. ▲ 3 · [VibeKing](https://vibeking.fun/product/5406)
 - [Voyager](https://voyager.fm) — Put agents where the work is. ▲ 2 · [VibeKing](https://vibeking.fun/product/5367)
-- [Novastart](https://novastart.com/) — Apps and files on an infinite canvas where people and AI agents work together. ▲ 2 · [VibeKing](https://vibeking.fun/product/5406)
 - [AI Content Shield](https://www.aicontentshield.app/) — AI Content Blocker for YouTube, Social Feeds & Google. ▲ 1 · [VibeKing](https://vibeking.fun/product/3362)
 - [Shrimp Tank](https://shrimptank.app/) — Aquarium app for shrimp keepers. ▲ 1 · [VibeKing](https://vibeking.fun/product/3424)
 - [BandMate](https://www.bandmatemusic.com/) — BandMate is a free cross-platform utility that synchronizes song management, chord visualization, and setlist… ▲ 1 · [VibeKing](https://vibeking.fun/product/4896)
