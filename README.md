@@ -4,7 +4,7 @@
 
 ### ➜ Full searchable directory: **[vibeking.fun](https://vibeking.fun)**
 
-This README is a daily snapshot. The live directory has search, category filters, upvoting, maker profiles and every one of the 2,646 products — this file only shows the top 15 per category.
+This README is a daily snapshot. The live directory has search, category filters, upvoting, maker profiles and every one of the 2,647 products — this file only shows the top 15 per category.
 
 | | |
 |---|---|
@@ -15,9 +15,9 @@ This README is a daily snapshot. The live directory has search, category filters
 
 ## How this list is built
 
-This file is **regenerated every day by [GitHub Actions](.github/workflows/update.yml)**, straight from the live [vibeking.fun](https://vibeking.fun) directory via its free public API (`GET /api/products`, no key, CORS enabled — see [the docs](https://vibeking.fun/api) or the [vibeking-api](https://github.com/0xvibly/vibeking-api) repo). Nothing here is hand-curated, so it never goes stale: **2,646 products** across **16 categories**, each section showing the top 15 by community upvotes. Last updated 2026-12-06.
+This file is **regenerated every day by [GitHub Actions](.github/workflows/update.yml)**, straight from the live [vibeking.fun](https://vibeking.fun) directory via its free public API (`GET /api/products`, no key, CORS enabled — see [the docs](https://vibeking.fun/api) or the [vibeking-api](https://github.com/0xvibly/vibeking-api) repo). Nothing here is hand-curated, so it never goes stale: **2,647 products** across **16 categories**, each section showing the top 15 by community upvotes. Last updated 2026-12-07.
 
-Every listed URL is re-probed on a schedule, and the source API publishes the result: **2,347 confirmed live**, 27 at risk, 272 dead, 0 not yet checked. Most directories never tell you how much of their index has rotted.
+Every listed URL is re-probed on a schedule, and the source API publishes the result: **2,343 confirmed live**, 32 at risk, 272 dead, 0 not yet checked. Most directories never tell you how much of their index has rotted.
 
 ## Contents
 
@@ -36,7 +36,7 @@ Every listed URL is re-probed on a schedule, and the source API publishes the re
 - [Community](#community) (40)
 - [Game](#game) (16)
 - [E-Commerce](#e-commerce) (15)
-- [Lifestyle](#lifestyle) (5)
+- [Lifestyle](#lifestyle) (6)
 - [Contributing](#contributing)
 
 ## AI Coding
@@ -344,6 +344,7 @@ Every listed URL is re-probed on a schedule, and the source API publishes the re
 - [Savvit](https://savvit.app) — Should you buy now or wait? ▲ 0 · [VibeKing](https://vibeking.fun/product/2705)
 - [Triply - AI Travel Planner](https://link.triply.au/peerpush) — Triply - AI Travel Planner is a mobile application that automates destination discovery by extracting… ▲ 0 · [VibeKing](https://vibeking.fun/product/4693)
 - [TrySomebody](https://www.trysomebody.com/) — TrySomebody provides a web-based platform for entrepreneurs and freelancers to access human-centered… ▲ 0 · [VibeKing](https://vibeking.fun/product/4727)
+- [HairTypes.org](https://hairtypes.org/) — A complete guide to all hair types, charts and care. ▲ 0 · [VibeKing](https://vibeking.fun/product/5480)
 
 ## Contributing
 
