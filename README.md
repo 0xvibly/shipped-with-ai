@@ -4,7 +4,7 @@
 
 ### ➜ Full searchable directory: **[vibeking.fun](https://vibeking.fun)**
 
-This README is a daily snapshot. The live directory has search, category filters, upvoting, maker profiles and every one of the 2,654 products — this file only shows the top 15 per category.
+This README is a daily snapshot. The live directory has search, category filters, upvoting, maker profiles and every one of the 2,655 products — this file only shows the top 15 per category.
 
 | | |
 |---|---|
@@ -15,15 +15,15 @@ This README is a daily snapshot. The live directory has search, category filters
 
 ## How this list is built
 
-This file is **regenerated every day by [GitHub Actions](.github/workflows/update.yml)**, straight from the live [vibeking.fun](https://vibeking.fun) directory via its free public API (`GET /api/products`, no key, CORS enabled — see [the docs](https://vibeking.fun/api) or the [vibeking-api](https://github.com/0xvibly/vibeking-api) repo). Nothing here is hand-curated, so it never goes stale: **2,654 products** across **16 categories**, each section showing the top 15 by community upvotes. Last updated 2026-12-22.
+This file is **regenerated every day by [GitHub Actions](.github/workflows/update.yml)**, straight from the live [vibeking.fun](https://vibeking.fun) directory via its free public API (`GET /api/products`, no key, CORS enabled — see [the docs](https://vibeking.fun/api) or the [vibeking-api](https://github.com/0xvibly/vibeking-api) repo). Nothing here is hand-curated, so it never goes stale: **2,655 products** across **16 categories**, each section showing the top 15 by community upvotes. Last updated 2026-12-23.
 
-Every listed URL is re-probed on a schedule, and the source API publishes the result: **2,329 confirmed live**, 40 at risk, 285 dead, 0 not yet checked. Most directories never tell you how much of their index has rotted.
+Every listed URL is re-probed on a schedule, and the source API publishes the result: **2,315 confirmed live**, 54 at risk, 286 dead, 0 not yet checked. Most directories never tell you how much of their index has rotted.
 
 ## Contents
 
 - [AI Coding](#ai-coding) (691)
 - [Dev Tools](#dev-tools) (414)
-- [Marketing](#marketing) (328)
+- [Marketing](#marketing) (329)
 - [SaaS](#saas) (241)
 - [Productivity](#productivity) (185)
 - [Design](#design) (166)
@@ -97,7 +97,7 @@ Every listed URL is re-probed on a schedule, and the source API publishes the re
 - [Lightfield](https://lightfield.app/) — AI-native CRM that builds itself and does work for you. ▲ 0 · [VibeKing](https://vibeking.fun/product/2714)
 - [ProdShort](https://prodshort.com/) — Turn meetings into ready-to-post shorts and posts. ▲ 0 · [VibeKing](https://vibeking.fun/product/2721)
 
-*…and 313 more in [Marketing on VibeKing](https://vibeking.fun/best).*
+*…and 314 more in [Marketing on VibeKing](https://vibeking.fun/best).*
 
 ## SaaS
 
