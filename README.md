@@ -4,7 +4,7 @@
 
 ### ➜ Full searchable directory: **[vibeking.fun](https://vibeking.fun)**
 
-This README is a daily snapshot. The live directory has search, category filters, upvoting, maker profiles and every one of the 2,655 products — this file only shows the top 15 per category.
+This README is a daily snapshot. The live directory has search, category filters, upvoting, maker profiles and every one of the 2,658 products — this file only shows the top 15 per category.
 
 | | |
 |---|---|
@@ -15,9 +15,9 @@ This README is a daily snapshot. The live directory has search, category filters
 
 ## How this list is built
 
-This file is **regenerated every day by [GitHub Actions](.github/workflows/update.yml)**, straight from the live [vibeking.fun](https://vibeking.fun) directory via its free public API (`GET /api/products`, no key, CORS enabled — see [the docs](https://vibeking.fun/api) or the [vibeking-api](https://github.com/0xvibly/vibeking-api) repo). Nothing here is hand-curated, so it never goes stale: **2,655 products** across **16 categories**, each section showing the top 15 by community upvotes. Last updated 2026-12-27.
+This file is **regenerated every day by [GitHub Actions](.github/workflows/update.yml)**, straight from the live [vibeking.fun](https://vibeking.fun) directory via its free public API (`GET /api/products`, no key, CORS enabled — see [the docs](https://vibeking.fun/api) or the [vibeking-api](https://github.com/0xvibly/vibeking-api) repo). Nothing here is hand-curated, so it never goes stale: **2,658 products** across **16 categories**, each section showing the top 15 by community upvotes. Last updated 2026-12-28.
 
-Every listed URL is re-probed on a schedule, and the source API publishes the result: **2,316 confirmed live**, 45 at risk, 294 dead, 0 not yet checked. Most directories never tell you how much of their index has rotted.
+Every listed URL is re-probed on a schedule, and the source API publishes the result: **2,330 confirmed live**, 33 at risk, 295 dead, 0 not yet checked. Most directories never tell you how much of their index has rotted.
 
 ## Contents
 
@@ -25,7 +25,7 @@ Every listed URL is re-probed on a schedule, and the source API publishes the re
 - [Dev Tools](#dev-tools) (414)
 - [Marketing](#marketing) (329)
 - [SaaS](#saas) (241)
-- [Productivity](#productivity) (185)
+- [Productivity](#productivity) (187)
 - [Design](#design) (166)
 - [Other](#other) (123)
 - [Fintech](#fintech) (113)
@@ -36,7 +36,7 @@ Every listed URL is re-probed on a schedule, and the source API publishes the re
 - [Community](#community) (40)
 - [Game](#game) (16)
 - [E-Commerce](#e-commerce) (15)
-- [Lifestyle](#lifestyle) (7)
+- [Lifestyle](#lifestyle) (8)
 - [Contributing](#contributing)
 
 ## AI Coding
@@ -137,7 +137,7 @@ Every listed URL is re-probed on a schedule, and the source API publishes the re
 - [ProductBridge](https://productbridge.io/) — Agent that collects feedback across multiple platforms. ▲ 0 · [VibeKing](https://vibeking.fun/product/2752)
 - [kuku](https://kuku.mom/) — Obsidian — but a lot has changed. ▲ 0 · [VibeKing](https://vibeking.fun/product/2757)
 
-*…and 170 more in [Productivity on VibeKing](https://vibeking.fun/best).*
+*…and 172 more in [Productivity on VibeKing](https://vibeking.fun/best).*
 
 ## Design
 
@@ -346,6 +346,7 @@ Every listed URL is re-probed on a schedule, and the source API publishes the re
 - [TrySomebody](https://www.trysomebody.com/) — TrySomebody provides a web-based platform for entrepreneurs and freelancers to access human-centered… ▲ 0 · [VibeKing](https://vibeking.fun/product/4727)
 - [HairTypes.org](https://hairtypes.org/) — A complete guide to all hair types, charts and care. ▲ 0 · [VibeKing](https://vibeking.fun/product/5480)
 - [RainbowPetAI](https://rainbowpetai.com) — Create a pet memorial and give your companion a star. ▲ 0 · [VibeKing](https://vibeking.fun/product/5496)
+- [Lo-Rain](https://lorain.app) — Animated rain and ambient scenes for your Mac desktop. ▲ 0 · [VibeKing](https://vibeking.fun/product/5526)
 
 ## Contributing
 
